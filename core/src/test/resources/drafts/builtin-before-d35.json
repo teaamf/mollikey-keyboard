@@ -1,0 +1,6585 @@
+{
+  "keyboards": [
+    {
+      "id": "english",
+      "name": "English",
+      "groupIds": [
+        "latin",
+        "symbols",
+        "emoji"
+      ],
+      "stateIds": [
+        "case",
+        "caps-lock"
+      ],
+      "languageProfileId": "en",
+      "feedbackProfileId": "standard",
+      "themeId": "dark"
+    },
+    {
+      "id": "french",
+      "name": "Français",
+      "groupIds": [
+        "latin-fr",
+        "symbols",
+        "emoji"
+      ],
+      "stateIds": [
+        "case",
+        "caps-lock"
+      ],
+      "languageProfileId": "fr",
+      "feedbackProfileId": "standard",
+      "themeId": "dark"
+    },
+    {
+      "id": "chinese-pinyin",
+      "name": "中文 拼音",
+      "groupIds": [
+        "latin",
+        "symbols",
+        "emoji"
+      ],
+      "stateIds": [
+        "case",
+        "caps-lock"
+      ],
+      "languageProfileId": "zh-pinyin",
+      "feedbackProfileId": "standard",
+      "themeId": "dark"
+    },
+    {
+      "id": "japanese-romaji",
+      "name": "日本語 ローマ字",
+      "groupIds": [
+        "latin",
+        "symbols",
+        "emoji"
+      ],
+      "stateIds": [
+        "case",
+        "caps-lock"
+      ],
+      "languageProfileId": "ja-romaji",
+      "feedbackProfileId": "standard",
+      "themeId": "dark"
+    },
+    {
+      "id": "korean",
+      "name": "한국어",
+      "groupIds": [
+        "hangul",
+        "symbols",
+        "emoji"
+      ],
+      "stateIds": [
+        "hangul-shift"
+      ],
+      "languageProfileId": "ko",
+      "feedbackProfileId": "standard",
+      "themeId": "dark"
+    },
+    {
+      "id": "arabic",
+      "name": "العربية",
+      "groupIds": [
+        "arabic",
+        "symbols",
+        "emoji"
+      ],
+      "languageProfileId": "ar",
+      "feedbackProfileId": "standard",
+      "themeId": "dark"
+    },
+    {
+      "id": "communication",
+      "name": "Communication (AAC)",
+      "groupIds": [
+        "aac-board",
+        "latin",
+        "symbols",
+        "emoji"
+      ],
+      "stateIds": [
+        "case",
+        "caps-lock"
+      ],
+      "languageProfileId": "en",
+      "feedbackProfileId": "spoken",
+      "themeId": "high-contrast"
+    }
+  ],
+  "groups": [
+    {
+      "id": "latin",
+      "name": "Latin letters",
+      "layoutId": "qwerty",
+      "placements": [
+        {
+          "buttonId": "key-q",
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-w",
+          "row": 0,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-e",
+          "row": 0,
+          "column": 4,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-r",
+          "row": 0,
+          "column": 6,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-t",
+          "row": 0,
+          "column": 8,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-y",
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-u",
+          "row": 0,
+          "column": 12,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-i",
+          "row": 0,
+          "column": 14,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-o",
+          "row": 0,
+          "column": 16,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-p",
+          "row": 0,
+          "column": 18,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-a",
+          "row": 1,
+          "column": 1,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-s",
+          "row": 1,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-d",
+          "row": 1,
+          "column": 5,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-f",
+          "row": 1,
+          "column": 7,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-g",
+          "row": 1,
+          "column": 9,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-h",
+          "row": 1,
+          "column": 11,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-j",
+          "row": 1,
+          "column": 13,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-k",
+          "row": 1,
+          "column": 15,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-l",
+          "row": 1,
+          "column": 17,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-z",
+          "row": 2,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-x",
+          "row": 2,
+          "column": 5,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-c",
+          "row": 2,
+          "column": 7,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-v",
+          "row": 2,
+          "column": 9,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-b",
+          "row": 2,
+          "column": 11,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-n",
+          "row": 2,
+          "column": 13,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "key-m",
+          "row": 2,
+          "column": 15,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "shift",
+          "row": 2,
+          "column": 0,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "delete",
+          "row": 2,
+          "column": 17,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "to-symbols",
+          "row": 3,
+          "column": 0,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "comma",
+          "row": 3,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "space",
+          "row": 3,
+          "column": 5,
+          "columnSpan": 8
+        },
+        {
+          "buttonId": "period",
+          "row": 3,
+          "column": 13,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "enter",
+          "row": 3,
+          "column": 15,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "to-emoji",
+          "row": 3,
+          "column": 18,
+          "columnSpan": 2
+        }
+      ]
+    },
+    {
+      "id": "fr-e-popup",
+      "layoutId": "popup-row",
+      "placements": [
+        {
+          "buttonId": "key-e9",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "buttonId": "key-e8",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "buttonId": "key-ea",
+          "row": 0,
+          "column": 2
+        },
+        {
+          "buttonId": "key-eb",
+          "row": 0,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "id": "fr-a-popup",
+      "layoutId": "popup-row",
+      "placements": [
+        {
+          "buttonId": "key-e0",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "buttonId": "key-e2",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "buttonId": "key-e6",
+          "row": 0,
+          "column": 2
+        }
+      ]
+    },
+    {
+      "id": "fr-c-popup",
+      "layoutId": "popup-row",
+      "placements": [
+        {
+          "buttonId": "key-e7",
+          "row": 0,
+          "column": 0
+        }
+      ]
+    },
+    {
+      "id": "fr-u-popup",
+      "layoutId": "popup-row",
+      "placements": [
+        {
+          "buttonId": "key-f9",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "buttonId": "key-fb",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "buttonId": "key-fc",
+          "row": 0,
+          "column": 2
+        }
+      ]
+    },
+    {
+      "id": "fr-i-popup",
+      "layoutId": "popup-row",
+      "placements": [
+        {
+          "buttonId": "key-ee",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "buttonId": "key-ef",
+          "row": 0,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "id": "fr-o-popup",
+      "layoutId": "popup-row",
+      "placements": [
+        {
+          "buttonId": "key-f4",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "buttonId": "key-153",
+          "row": 0,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "id": "symbols",
+      "name": "Symbols",
+      "layoutId": "qwerty",
+      "placements": [
+        {
+          "buttonId": "sym-31",
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-32",
+          "row": 0,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-33",
+          "row": 0,
+          "column": 4,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-34",
+          "row": 0,
+          "column": 6,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-35",
+          "row": 0,
+          "column": 8,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-36",
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-37",
+          "row": 0,
+          "column": 12,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-38",
+          "row": 0,
+          "column": 14,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-39",
+          "row": 0,
+          "column": 16,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-30",
+          "row": 0,
+          "column": 18,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-40",
+          "row": 1,
+          "column": 1,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-23",
+          "row": 1,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-20ac",
+          "row": 1,
+          "column": 5,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-25",
+          "row": 1,
+          "column": 7,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-26",
+          "row": 1,
+          "column": 9,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-2d",
+          "row": 1,
+          "column": 11,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-2b",
+          "row": 1,
+          "column": 13,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-28",
+          "row": 1,
+          "column": 15,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-29",
+          "row": 1,
+          "column": 17,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-2a",
+          "row": 2,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-22",
+          "row": 2,
+          "column": 4,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-27",
+          "row": 2,
+          "column": 6,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-3a",
+          "row": 2,
+          "column": 8,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-3b",
+          "row": 2,
+          "column": 10,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-21",
+          "row": 2,
+          "column": 12,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-3f",
+          "row": 2,
+          "column": 14,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "sym-2f",
+          "row": 2,
+          "column": 16,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "delete",
+          "row": 2,
+          "column": 18,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "home",
+          "row": 3,
+          "column": 0,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "comma",
+          "row": 3,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "space",
+          "row": 3,
+          "column": 5,
+          "columnSpan": 8
+        },
+        {
+          "buttonId": "period",
+          "row": 3,
+          "column": 13,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "enter",
+          "row": 3,
+          "column": 15,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "to-emoji",
+          "row": 3,
+          "column": 18,
+          "columnSpan": 2
+        }
+      ]
+    },
+    {
+      "id": "emoji",
+      "name": "Emoji",
+      "layoutId": "emoji",
+      "placements": [
+        {
+          "buttonId": "emoji-1f600",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "buttonId": "emoji-1f602",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "buttonId": "emoji-2764-fe0f",
+          "row": 0,
+          "column": 2
+        },
+        {
+          "buttonId": "emoji-1f44d",
+          "row": 0,
+          "column": 3
+        },
+        {
+          "buttonId": "emoji-1f44d-1f3fd",
+          "row": 0,
+          "column": 4
+        },
+        {
+          "buttonId": "emoji-1f64f",
+          "row": 0,
+          "column": 5
+        },
+        {
+          "buttonId": "emoji-1f389",
+          "row": 0,
+          "column": 6
+        },
+        {
+          "buttonId": "emoji-1f622",
+          "row": 0,
+          "column": 7
+        },
+        {
+          "buttonId": "emoji-1f469-200d-1f4bb",
+          "row": 1,
+          "column": 0
+        },
+        {
+          "buttonId": "emoji-1f1f5-1f1f9",
+          "row": 1,
+          "column": 1
+        },
+        {
+          "buttonId": "emoji-1f525",
+          "row": 1,
+          "column": 2
+        },
+        {
+          "buttonId": "emoji-2705",
+          "row": 1,
+          "column": 3
+        },
+        {
+          "buttonId": "emoji-1f914",
+          "row": 1,
+          "column": 4
+        },
+        {
+          "buttonId": "emoji-1f634",
+          "row": 1,
+          "column": 5
+        },
+        {
+          "buttonId": "emoji-1f355",
+          "row": 1,
+          "column": 6
+        },
+        {
+          "buttonId": "emoji-2615",
+          "row": 1,
+          "column": 7
+        },
+        {
+          "buttonId": "home",
+          "row": 2,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "space",
+          "row": 2,
+          "column": 2,
+          "columnSpan": 4
+        },
+        {
+          "buttonId": "delete",
+          "row": 2,
+          "column": 6,
+          "columnSpan": 2
+        }
+      ]
+    },
+    {
+      "id": "hangul",
+      "name": "Hangul 2-set",
+      "layoutId": "qwerty",
+      "placements": [
+        {
+          "buttonId": "jamo-3142",
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3148",
+          "row": 0,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3137",
+          "row": 0,
+          "column": 4,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3131",
+          "row": 0,
+          "column": 6,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3145",
+          "row": 0,
+          "column": 8,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-315b",
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3155",
+          "row": 0,
+          "column": 12,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3151",
+          "row": 0,
+          "column": 14,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3150",
+          "row": 0,
+          "column": 16,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3154",
+          "row": 0,
+          "column": 18,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3141",
+          "row": 1,
+          "column": 1,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3134",
+          "row": 1,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3147",
+          "row": 1,
+          "column": 5,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3139",
+          "row": 1,
+          "column": 7,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-314e",
+          "row": 1,
+          "column": 9,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3157",
+          "row": 1,
+          "column": 11,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3153",
+          "row": 1,
+          "column": 13,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-314f",
+          "row": 1,
+          "column": 15,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3163",
+          "row": 1,
+          "column": 17,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-314b",
+          "row": 2,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-314c",
+          "row": 2,
+          "column": 5,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-314a",
+          "row": 2,
+          "column": 7,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-314d",
+          "row": 2,
+          "column": 9,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3160",
+          "row": 2,
+          "column": 11,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-315c",
+          "row": 2,
+          "column": 13,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "jamo-3161",
+          "row": 2,
+          "column": 15,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "hangul-shift",
+          "row": 2,
+          "column": 0,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "delete",
+          "row": 2,
+          "column": 17,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "to-symbols",
+          "row": 3,
+          "column": 0,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "comma",
+          "row": 3,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "space",
+          "row": 3,
+          "column": 5,
+          "columnSpan": 8
+        },
+        {
+          "buttonId": "period",
+          "row": 3,
+          "column": 13,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "enter",
+          "row": 3,
+          "column": 15,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "to-emoji",
+          "row": 3,
+          "column": 18,
+          "columnSpan": 2
+        }
+      ]
+    },
+    {
+      "id": "arabic",
+      "name": "Arabic",
+      "layoutId": "arabic",
+      "placements": [
+        {
+          "buttonId": "ar-636",
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-635",
+          "row": 0,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-62b",
+          "row": 0,
+          "column": 4,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-642",
+          "row": 0,
+          "column": 6,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-641",
+          "row": 0,
+          "column": 8,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-63a",
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-639",
+          "row": 0,
+          "column": 12,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-647",
+          "row": 0,
+          "column": 14,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-62e",
+          "row": 0,
+          "column": 16,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-62d",
+          "row": 0,
+          "column": 18,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-62c",
+          "row": 0,
+          "column": 20,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-634",
+          "row": 1,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-633",
+          "row": 1,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-64a",
+          "row": 1,
+          "column": 4,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-628",
+          "row": 1,
+          "column": 6,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-644",
+          "row": 1,
+          "column": 8,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-627",
+          "row": 1,
+          "column": 10,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-62a",
+          "row": 1,
+          "column": 12,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-646",
+          "row": 1,
+          "column": 14,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-645",
+          "row": 1,
+          "column": 16,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-643",
+          "row": 1,
+          "column": 18,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-637",
+          "row": 1,
+          "column": 20,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-626",
+          "row": 2,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-621",
+          "row": 2,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-624",
+          "row": 2,
+          "column": 4,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-631",
+          "row": 2,
+          "column": 6,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-649",
+          "row": 2,
+          "column": 8,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-629",
+          "row": 2,
+          "column": 10,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-648",
+          "row": 2,
+          "column": 12,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-632",
+          "row": 2,
+          "column": 14,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-638",
+          "row": 2,
+          "column": 16,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "ar-62f",
+          "row": 2,
+          "column": 18,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "delete",
+          "row": 2,
+          "column": 20,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "to-symbols",
+          "row": 3,
+          "column": 0,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "ar-comma",
+          "row": 3,
+          "column": 3,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "space",
+          "row": 3,
+          "column": 5,
+          "columnSpan": 10
+        },
+        {
+          "buttonId": "period",
+          "row": 3,
+          "column": 15,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "enter",
+          "row": 3,
+          "column": 17,
+          "columnSpan": 3
+        },
+        {
+          "buttonId": "to-emoji",
+          "row": 3,
+          "column": 20,
+          "columnSpan": 2
+        }
+      ]
+    },
+    {
+      "id": "aac-board",
+      "name": "Communication board",
+      "layoutId": "aac-4x4",
+      "placements": [
+        {
+          "buttonId": "aac-water",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "buttonId": "aac-food",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "buttonId": "aac-yes",
+          "row": 0,
+          "column": 2
+        },
+        {
+          "buttonId": "aac-no",
+          "row": 0,
+          "column": 3
+        },
+        {
+          "buttonId": "aac-help",
+          "row": 1,
+          "column": 0
+        },
+        {
+          "buttonId": "aac-toilet",
+          "row": 1,
+          "column": 1
+        },
+        {
+          "buttonId": "aac-happy",
+          "row": 1,
+          "column": 2
+        },
+        {
+          "buttonId": "aac-tired",
+          "row": 1,
+          "column": 3
+        },
+        {
+          "buttonId": "aac-chime",
+          "row": 2,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "aac-emergency",
+          "row": 2,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "aac-letters",
+          "row": 3,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "delete",
+          "row": 3,
+          "column": 2
+        },
+        {
+          "buttonId": "space",
+          "row": 3,
+          "column": 3
+        }
+      ],
+      "feedbackProfileId": "spoken"
+    },
+    {
+      "id": "aac-emergency",
+      "name": "Emergency phrases",
+      "layoutId": "aac-4x4",
+      "placements": [
+        {
+          "buttonId": "em-help-now",
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "em-call-carer",
+          "row": 0,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "em-pain",
+          "row": 1,
+          "column": 0,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "em-breathe",
+          "row": 1,
+          "column": 2,
+          "columnSpan": 2
+        },
+        {
+          "buttonId": "em-back",
+          "row": 2,
+          "column": 0,
+          "columnSpan": 4
+        }
+      ],
+      "styleOverride": {
+        "background": "#FF000000",
+        "foreground": "#FFFFEB3B",
+        "fontSizeSp": 22.0,
+        "fontWeight": 700,
+        "borderWidthDp": 2.0,
+        "borderColor": "#FFFFEB3B"
+      }
+    }
+  ],
+  "groupVariants": [
+    {
+      "id": "latin-fr",
+      "name": "Latin letters (French)",
+      "baseGroupId": "latin",
+      "overrides": [
+        {
+          "buttonId": "key-e",
+          "trigger": "LONG_PRESS",
+          "effectId": "show-fr-e-popup"
+        },
+        {
+          "buttonId": "key-a",
+          "trigger": "LONG_PRESS",
+          "effectId": "show-fr-a-popup"
+        },
+        {
+          "buttonId": "key-c",
+          "trigger": "LONG_PRESS",
+          "effectId": "show-fr-c-popup"
+        },
+        {
+          "buttonId": "key-u",
+          "trigger": "LONG_PRESS",
+          "effectId": "show-fr-u-popup"
+        },
+        {
+          "buttonId": "key-i",
+          "trigger": "LONG_PRESS",
+          "effectId": "show-fr-i-popup"
+        },
+        {
+          "buttonId": "key-o",
+          "trigger": "LONG_PRESS",
+          "effectId": "show-fr-o-popup"
+        }
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "id": "qwerty",
+      "rows": 4,
+      "columns": 20
+    },
+    {
+      "id": "arabic",
+      "rows": 4,
+      "columns": 22,
+      "horizontalDirection": "RTL"
+    },
+    {
+      "id": "popup-row",
+      "rows": 1,
+      "columns": 6,
+      "padding": 6.0
+    },
+    {
+      "id": "aac-4x4",
+      "rows": 4,
+      "columns": 4,
+      "horizontalGap": 8.0,
+      "verticalGap": 8.0,
+      "padding": 8.0
+    },
+    {
+      "id": "emoji",
+      "rows": 3,
+      "columns": 8
+    }
+  ],
+  "buttons": [
+    {
+      "id": "delete",
+      "presentation": {
+        "text": "⌫",
+        "contentDescription": "Delete"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "delete-backward"
+        },
+        {
+          "trigger": "REPEAT",
+          "effectId": "delete-backward"
+        }
+      ],
+      "styleProfileId": "command-key"
+    },
+    {
+      "id": "space",
+      "presentation": {
+        "text": "space",
+        "contentDescription": "Space"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-space"
+        },
+        {
+          "trigger": "LONG_PRESS",
+          "effectId": "switch-ime"
+        }
+      ]
+    },
+    {
+      "id": "enter",
+      "presentation": {
+        "text": "⏎",
+        "contentDescription": "Enter"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "editor-enter"
+        }
+      ],
+      "styleProfileId": "accent-key"
+    },
+    {
+      "id": "comma",
+      "presentation": {
+        "text": ","
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2c"
+        }
+      ]
+    },
+    {
+      "id": "period",
+      "presentation": {
+        "text": "."
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2e"
+        }
+      ]
+    },
+    {
+      "id": "to-symbols",
+      "presentation": {
+        "text": "?123",
+        "contentDescription": "Symbols"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "navigate-symbols"
+        }
+      ],
+      "styleProfileId": "command-key"
+    },
+    {
+      "id": "to-emoji",
+      "presentation": {
+        "text": "☺",
+        "contentDescription": "Emoji"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "navigate-emoji"
+        }
+      ],
+      "styleProfileId": "command-key"
+    },
+    {
+      "id": "home",
+      "presentation": {
+        "text": "ABC",
+        "contentDescription": "Back"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "navigate-home"
+        }
+      ],
+      "styleProfileId": "command-key"
+    },
+    {
+      "id": "shift",
+      "presentation": {
+        "text": "⇧",
+        "contentDescription": "Shift"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "toggle-case"
+        },
+        {
+          "trigger": "DOUBLE_TAP",
+          "effectId": "caps-on"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "⇪",
+            "contentDescription": "Caps lock, on"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "caps-off"
+            }
+          ],
+          "styleOverride": {
+            "background": "#FF2B5CC2"
+          }
+        },
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "⇧",
+            "contentDescription": "Shift, on"
+          },
+          "styleOverride": {
+            "background": "#FF2B5CC2"
+          }
+        }
+      ],
+      "styleProfileId": "command-key"
+    },
+    {
+      "id": "key-q",
+      "presentation": {
+        "text": "q",
+        "contentDescription": "q"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-71"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Q",
+            "contentDescription": "Q"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-51"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Q",
+            "contentDescription": "Q"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-51"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-w",
+      "presentation": {
+        "text": "w",
+        "contentDescription": "w"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-77"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "W",
+            "contentDescription": "W"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-57"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "W",
+            "contentDescription": "W"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-e",
+      "presentation": {
+        "text": "e",
+        "contentDescription": "e"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-65"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "E",
+            "contentDescription": "E"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-45"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "E",
+            "contentDescription": "E"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-45"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-r",
+      "presentation": {
+        "text": "r",
+        "contentDescription": "r"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-72"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "R",
+            "contentDescription": "R"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-52"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "R",
+            "contentDescription": "R"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-t",
+      "presentation": {
+        "text": "t",
+        "contentDescription": "t"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-74"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "T",
+            "contentDescription": "T"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-54"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "T",
+            "contentDescription": "T"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-y",
+      "presentation": {
+        "text": "y",
+        "contentDescription": "y"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-79"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Y",
+            "contentDescription": "Y"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-59"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Y",
+            "contentDescription": "Y"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-59"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-u",
+      "presentation": {
+        "text": "u",
+        "contentDescription": "u"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-75"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "U",
+            "contentDescription": "U"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-55"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "U",
+            "contentDescription": "U"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-55"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-i",
+      "presentation": {
+        "text": "i",
+        "contentDescription": "i"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-69"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "I",
+            "contentDescription": "I"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-49"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "I",
+            "contentDescription": "I"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-o",
+      "presentation": {
+        "text": "o",
+        "contentDescription": "o"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-6f"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "O",
+            "contentDescription": "O"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4f"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "O",
+            "contentDescription": "O"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-p",
+      "presentation": {
+        "text": "p",
+        "contentDescription": "p"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-70"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "P",
+            "contentDescription": "P"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-50"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "P",
+            "contentDescription": "P"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-50"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-a",
+      "presentation": {
+        "text": "a",
+        "contentDescription": "a"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-61"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "A",
+            "contentDescription": "A"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-41"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "A",
+            "contentDescription": "A"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-41"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-s",
+      "presentation": {
+        "text": "s",
+        "contentDescription": "s"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-73"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "S",
+            "contentDescription": "S"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-53"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "S",
+            "contentDescription": "S"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-53"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-d",
+      "presentation": {
+        "text": "d",
+        "contentDescription": "d"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-64"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "D",
+            "contentDescription": "D"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-44"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "D",
+            "contentDescription": "D"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-44"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-f",
+      "presentation": {
+        "text": "f",
+        "contentDescription": "f"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-66"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "F",
+            "contentDescription": "F"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-46"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "F",
+            "contentDescription": "F"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-g",
+      "presentation": {
+        "text": "g",
+        "contentDescription": "g"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-67"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "G",
+            "contentDescription": "G"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-47"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "G",
+            "contentDescription": "G"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-47"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-h",
+      "presentation": {
+        "text": "h",
+        "contentDescription": "h"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-68"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "H",
+            "contentDescription": "H"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-48"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "H",
+            "contentDescription": "H"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-48"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-j",
+      "presentation": {
+        "text": "j",
+        "contentDescription": "j"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-6a"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "J",
+            "contentDescription": "J"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4a"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "J",
+            "contentDescription": "J"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-k",
+      "presentation": {
+        "text": "k",
+        "contentDescription": "k"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-6b"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "K",
+            "contentDescription": "K"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4b"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "K",
+            "contentDescription": "K"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-l",
+      "presentation": {
+        "text": "l",
+        "contentDescription": "l"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-6c"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "L",
+            "contentDescription": "L"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4c"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "L",
+            "contentDescription": "L"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-z",
+      "presentation": {
+        "text": "z",
+        "contentDescription": "z"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-7a"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Z",
+            "contentDescription": "Z"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-5a"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Z",
+            "contentDescription": "Z"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-5a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-x",
+      "presentation": {
+        "text": "x",
+        "contentDescription": "x"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-78"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "X",
+            "contentDescription": "X"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-58"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "X",
+            "contentDescription": "X"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-c",
+      "presentation": {
+        "text": "c",
+        "contentDescription": "c"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-63"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "C",
+            "contentDescription": "C"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-43"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "C",
+            "contentDescription": "C"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-43"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-v",
+      "presentation": {
+        "text": "v",
+        "contentDescription": "v"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-76"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "V",
+            "contentDescription": "V"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-56"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "V",
+            "contentDescription": "V"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-56"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-b",
+      "presentation": {
+        "text": "b",
+        "contentDescription": "b"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-62"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "B",
+            "contentDescription": "B"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-42"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "B",
+            "contentDescription": "B"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-42"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-n",
+      "presentation": {
+        "text": "n",
+        "contentDescription": "n"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-6e"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "N",
+            "contentDescription": "N"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4e"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "N",
+            "contentDescription": "N"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-m",
+      "presentation": {
+        "text": "m",
+        "contentDescription": "m"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-6d"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "M",
+            "contentDescription": "M"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4d"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "M",
+            "contentDescription": "M"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-4d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-e9",
+      "presentation": {
+        "text": "é",
+        "contentDescription": "é"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-e9"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "É",
+            "contentDescription": "É"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c9"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "É",
+            "contentDescription": "É"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-e8",
+      "presentation": {
+        "text": "è",
+        "contentDescription": "è"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-e8"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "È",
+            "contentDescription": "È"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c8"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "È",
+            "contentDescription": "È"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-ea",
+      "presentation": {
+        "text": "ê",
+        "contentDescription": "ê"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-ea"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Ê",
+            "contentDescription": "Ê"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-ca"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Ê",
+            "contentDescription": "Ê"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-ca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-eb",
+      "presentation": {
+        "text": "ë",
+        "contentDescription": "ë"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-eb"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Ë",
+            "contentDescription": "Ë"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-cb"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Ë",
+            "contentDescription": "Ë"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-cb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-e0",
+      "presentation": {
+        "text": "à",
+        "contentDescription": "à"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-e0"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "À",
+            "contentDescription": "À"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c0"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "À",
+            "contentDescription": "À"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-e2",
+      "presentation": {
+        "text": "â",
+        "contentDescription": "â"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-e2"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Â",
+            "contentDescription": "Â"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c2"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Â",
+            "contentDescription": "Â"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-e6",
+      "presentation": {
+        "text": "æ",
+        "contentDescription": "æ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-e6"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Æ",
+            "contentDescription": "Æ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c6"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Æ",
+            "contentDescription": "Æ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-e7",
+      "presentation": {
+        "text": "ç",
+        "contentDescription": "ç"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-e7"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Ç",
+            "contentDescription": "Ç"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c7"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Ç",
+            "contentDescription": "Ç"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-c7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-f9",
+      "presentation": {
+        "text": "ù",
+        "contentDescription": "ù"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-f9"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Ù",
+            "contentDescription": "Ù"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-d9"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Ù",
+            "contentDescription": "Ù"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-d9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-fb",
+      "presentation": {
+        "text": "û",
+        "contentDescription": "û"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-fb"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Û",
+            "contentDescription": "Û"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-db"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Û",
+            "contentDescription": "Û"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-db"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-fc",
+      "presentation": {
+        "text": "ü",
+        "contentDescription": "ü"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-fc"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Ü",
+            "contentDescription": "Ü"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-dc"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Ü",
+            "contentDescription": "Ü"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-dc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-ee",
+      "presentation": {
+        "text": "î",
+        "contentDescription": "î"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-ee"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Î",
+            "contentDescription": "Î"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-ce"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Î",
+            "contentDescription": "Î"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-ce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-ef",
+      "presentation": {
+        "text": "ï",
+        "contentDescription": "ï"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-ef"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Ï",
+            "contentDescription": "Ï"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-cf"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Ï",
+            "contentDescription": "Ï"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-cf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-f4",
+      "presentation": {
+        "text": "ô",
+        "contentDescription": "ô"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-f4"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Ô",
+            "contentDescription": "Ô"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-d4"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Ô",
+            "contentDescription": "Ô"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-153",
+      "presentation": {
+        "text": "œ",
+        "contentDescription": "œ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-153"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "Œ",
+            "contentDescription": "Œ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-152"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stateId": "caps-lock",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "Œ",
+            "contentDescription": "Œ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-152"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-31",
+      "presentation": {
+        "text": "1"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-31"
+        }
+      ]
+    },
+    {
+      "id": "sym-32",
+      "presentation": {
+        "text": "2"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-32"
+        }
+      ]
+    },
+    {
+      "id": "sym-33",
+      "presentation": {
+        "text": "3"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-33"
+        }
+      ]
+    },
+    {
+      "id": "sym-34",
+      "presentation": {
+        "text": "4"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-34"
+        }
+      ]
+    },
+    {
+      "id": "sym-35",
+      "presentation": {
+        "text": "5"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-35"
+        }
+      ]
+    },
+    {
+      "id": "sym-36",
+      "presentation": {
+        "text": "6"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-36"
+        }
+      ]
+    },
+    {
+      "id": "sym-37",
+      "presentation": {
+        "text": "7"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-37"
+        }
+      ]
+    },
+    {
+      "id": "sym-38",
+      "presentation": {
+        "text": "8"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-38"
+        }
+      ]
+    },
+    {
+      "id": "sym-39",
+      "presentation": {
+        "text": "9"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-39"
+        }
+      ]
+    },
+    {
+      "id": "sym-30",
+      "presentation": {
+        "text": "0"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-30"
+        }
+      ]
+    },
+    {
+      "id": "sym-40",
+      "presentation": {
+        "text": "@"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-40"
+        }
+      ]
+    },
+    {
+      "id": "sym-23",
+      "presentation": {
+        "text": "#"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-23"
+        }
+      ]
+    },
+    {
+      "id": "sym-20ac",
+      "presentation": {
+        "text": "€"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-20ac"
+        }
+      ]
+    },
+    {
+      "id": "sym-25",
+      "presentation": {
+        "text": "%"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-25"
+        }
+      ]
+    },
+    {
+      "id": "sym-26",
+      "presentation": {
+        "text": "&"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-26"
+        }
+      ]
+    },
+    {
+      "id": "sym-2d",
+      "presentation": {
+        "text": "-"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2d"
+        }
+      ]
+    },
+    {
+      "id": "sym-2b",
+      "presentation": {
+        "text": "+"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2b"
+        }
+      ]
+    },
+    {
+      "id": "sym-28",
+      "presentation": {
+        "text": "("
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-28"
+        }
+      ]
+    },
+    {
+      "id": "sym-29",
+      "presentation": {
+        "text": ")"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-29"
+        }
+      ]
+    },
+    {
+      "id": "sym-2a",
+      "presentation": {
+        "text": "*"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2a"
+        }
+      ]
+    },
+    {
+      "id": "sym-22",
+      "presentation": {
+        "text": "\""
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-22"
+        }
+      ]
+    },
+    {
+      "id": "sym-27",
+      "presentation": {
+        "text": "'"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-27"
+        }
+      ]
+    },
+    {
+      "id": "sym-3a",
+      "presentation": {
+        "text": ":"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-3a"
+        }
+      ]
+    },
+    {
+      "id": "sym-3b",
+      "presentation": {
+        "text": ";"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-3b"
+        }
+      ]
+    },
+    {
+      "id": "sym-21",
+      "presentation": {
+        "text": "!"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-21"
+        }
+      ]
+    },
+    {
+      "id": "sym-3f",
+      "presentation": {
+        "text": "?"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-3f"
+        }
+      ]
+    },
+    {
+      "id": "sym-2f",
+      "presentation": {
+        "text": "/"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2f"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f600",
+      "presentation": {
+        "text": "😀"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f600"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f602",
+      "presentation": {
+        "text": "😂"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f602"
+        }
+      ]
+    },
+    {
+      "id": "emoji-2764-fe0f",
+      "presentation": {
+        "text": "❤️"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2764-fe0f"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f44d",
+      "presentation": {
+        "text": "👍"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f44d"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f44d-1f3fd",
+      "presentation": {
+        "text": "👍🏽"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f44d-1f3fd"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f64f",
+      "presentation": {
+        "text": "🙏"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f64f"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f389",
+      "presentation": {
+        "text": "🎉"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f389"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f622",
+      "presentation": {
+        "text": "😢"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f622"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f469-200d-1f4bb",
+      "presentation": {
+        "text": "👩‍💻"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f469-200d-1f4bb"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f1f5-1f1f9",
+      "presentation": {
+        "text": "🇵🇹"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f1f5-1f1f9"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f525",
+      "presentation": {
+        "text": "🔥"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f525"
+        }
+      ]
+    },
+    {
+      "id": "emoji-2705",
+      "presentation": {
+        "text": "✅"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2705"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f914",
+      "presentation": {
+        "text": "🤔"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f914"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f634",
+      "presentation": {
+        "text": "😴"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f634"
+        }
+      ]
+    },
+    {
+      "id": "emoji-1f355",
+      "presentation": {
+        "text": "🍕"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-1f355"
+        }
+      ]
+    },
+    {
+      "id": "emoji-2615",
+      "presentation": {
+        "text": "☕"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-2615"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3142",
+      "presentation": {
+        "text": "ㅂ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3142"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "hangul-shift",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "ㅃ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-3143"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jamo-3148",
+      "presentation": {
+        "text": "ㅈ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3148"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "hangul-shift",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "ㅉ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-3149"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jamo-3137",
+      "presentation": {
+        "text": "ㄷ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3137"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "hangul-shift",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "ㄸ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-3138"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jamo-3131",
+      "presentation": {
+        "text": "ㄱ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3131"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "hangul-shift",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "ㄲ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-3132"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jamo-3145",
+      "presentation": {
+        "text": "ㅅ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3145"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "hangul-shift",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "ㅆ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-3146"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jamo-315b",
+      "presentation": {
+        "text": "ㅛ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-315b"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3155",
+      "presentation": {
+        "text": "ㅕ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3155"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3151",
+      "presentation": {
+        "text": "ㅑ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3151"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3150",
+      "presentation": {
+        "text": "ㅐ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3150"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "hangul-shift",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "ㅒ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-3152"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jamo-3154",
+      "presentation": {
+        "text": "ㅔ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3154"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "hangul-shift",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "ㅖ"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "token-3156"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jamo-3141",
+      "presentation": {
+        "text": "ㅁ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3141"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3134",
+      "presentation": {
+        "text": "ㄴ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3134"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3147",
+      "presentation": {
+        "text": "ㅇ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3147"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3139",
+      "presentation": {
+        "text": "ㄹ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3139"
+        }
+      ]
+    },
+    {
+      "id": "jamo-314e",
+      "presentation": {
+        "text": "ㅎ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-314e"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3157",
+      "presentation": {
+        "text": "ㅗ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3157"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3153",
+      "presentation": {
+        "text": "ㅓ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3153"
+        }
+      ]
+    },
+    {
+      "id": "jamo-314f",
+      "presentation": {
+        "text": "ㅏ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-314f"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3163",
+      "presentation": {
+        "text": "ㅣ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3163"
+        }
+      ]
+    },
+    {
+      "id": "jamo-314b",
+      "presentation": {
+        "text": "ㅋ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-314b"
+        }
+      ]
+    },
+    {
+      "id": "jamo-314c",
+      "presentation": {
+        "text": "ㅌ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-314c"
+        }
+      ]
+    },
+    {
+      "id": "jamo-314a",
+      "presentation": {
+        "text": "ㅊ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-314a"
+        }
+      ]
+    },
+    {
+      "id": "jamo-314d",
+      "presentation": {
+        "text": "ㅍ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-314d"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3160",
+      "presentation": {
+        "text": "ㅠ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3160"
+        }
+      ]
+    },
+    {
+      "id": "jamo-315c",
+      "presentation": {
+        "text": "ㅜ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-315c"
+        }
+      ]
+    },
+    {
+      "id": "jamo-3161",
+      "presentation": {
+        "text": "ㅡ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "token-3161"
+        }
+      ]
+    },
+    {
+      "id": "hangul-shift",
+      "presentation": {
+        "text": "⇧",
+        "contentDescription": "Shift"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "toggle-hangul-shift"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "hangul-shift",
+            "value": "on"
+          },
+          "presentation": {
+            "text": "⇧",
+            "contentDescription": "Shift, on"
+          },
+          "styleOverride": {
+            "background": "#FF2B5CC2"
+          }
+        }
+      ],
+      "styleProfileId": "command-key"
+    },
+    {
+      "id": "ar-636",
+      "presentation": {
+        "text": "ض"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-636"
+        }
+      ]
+    },
+    {
+      "id": "ar-635",
+      "presentation": {
+        "text": "ص"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-635"
+        }
+      ]
+    },
+    {
+      "id": "ar-62b",
+      "presentation": {
+        "text": "ث"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-62b"
+        }
+      ]
+    },
+    {
+      "id": "ar-642",
+      "presentation": {
+        "text": "ق"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-642"
+        }
+      ]
+    },
+    {
+      "id": "ar-641",
+      "presentation": {
+        "text": "ف"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-641"
+        }
+      ]
+    },
+    {
+      "id": "ar-63a",
+      "presentation": {
+        "text": "غ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-63a"
+        }
+      ]
+    },
+    {
+      "id": "ar-639",
+      "presentation": {
+        "text": "ع"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-639"
+        }
+      ]
+    },
+    {
+      "id": "ar-647",
+      "presentation": {
+        "text": "ه"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-647"
+        }
+      ]
+    },
+    {
+      "id": "ar-62e",
+      "presentation": {
+        "text": "خ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-62e"
+        }
+      ]
+    },
+    {
+      "id": "ar-62d",
+      "presentation": {
+        "text": "ح"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-62d"
+        }
+      ]
+    },
+    {
+      "id": "ar-62c",
+      "presentation": {
+        "text": "ج"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-62c"
+        }
+      ]
+    },
+    {
+      "id": "ar-634",
+      "presentation": {
+        "text": "ش"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-634"
+        }
+      ]
+    },
+    {
+      "id": "ar-633",
+      "presentation": {
+        "text": "س"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-633"
+        }
+      ]
+    },
+    {
+      "id": "ar-64a",
+      "presentation": {
+        "text": "ي"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-64a"
+        }
+      ]
+    },
+    {
+      "id": "ar-628",
+      "presentation": {
+        "text": "ب"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-628"
+        }
+      ]
+    },
+    {
+      "id": "ar-644",
+      "presentation": {
+        "text": "ل"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-644"
+        }
+      ]
+    },
+    {
+      "id": "ar-627",
+      "presentation": {
+        "text": "ا"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-627"
+        }
+      ]
+    },
+    {
+      "id": "ar-62a",
+      "presentation": {
+        "text": "ت"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-62a"
+        }
+      ]
+    },
+    {
+      "id": "ar-646",
+      "presentation": {
+        "text": "ن"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-646"
+        }
+      ]
+    },
+    {
+      "id": "ar-645",
+      "presentation": {
+        "text": "م"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-645"
+        }
+      ]
+    },
+    {
+      "id": "ar-643",
+      "presentation": {
+        "text": "ك"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-643"
+        }
+      ]
+    },
+    {
+      "id": "ar-637",
+      "presentation": {
+        "text": "ط"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-637"
+        }
+      ]
+    },
+    {
+      "id": "ar-626",
+      "presentation": {
+        "text": "ئ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-626"
+        }
+      ]
+    },
+    {
+      "id": "ar-621",
+      "presentation": {
+        "text": "ء"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-621"
+        }
+      ]
+    },
+    {
+      "id": "ar-624",
+      "presentation": {
+        "text": "ؤ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-624"
+        }
+      ]
+    },
+    {
+      "id": "ar-631",
+      "presentation": {
+        "text": "ر"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-631"
+        }
+      ]
+    },
+    {
+      "id": "ar-649",
+      "presentation": {
+        "text": "ى"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-649"
+        }
+      ]
+    },
+    {
+      "id": "ar-629",
+      "presentation": {
+        "text": "ة"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-629"
+        }
+      ]
+    },
+    {
+      "id": "ar-648",
+      "presentation": {
+        "text": "و"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-648"
+        }
+      ]
+    },
+    {
+      "id": "ar-632",
+      "presentation": {
+        "text": "ز"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-632"
+        }
+      ]
+    },
+    {
+      "id": "ar-638",
+      "presentation": {
+        "text": "ظ"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-638"
+        }
+      ]
+    },
+    {
+      "id": "ar-62f",
+      "presentation": {
+        "text": "د"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-62f"
+        }
+      ]
+    },
+    {
+      "id": "ar-comma",
+      "presentation": {
+        "text": "،"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-60c"
+        }
+      ]
+    },
+    {
+      "id": "aac-water",
+      "presentation": {
+        "text": "Water",
+        "imageAssetId": "img-water",
+        "contentDescription": "I would like some water"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-say-water"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-food",
+      "presentation": {
+        "text": "Hungry",
+        "imageAssetId": "img-food",
+        "contentDescription": "I am hungry"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-say-food"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-yes",
+      "presentation": {
+        "text": "Yes",
+        "imageAssetId": "img-yes",
+        "contentDescription": "Yes"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-say-yes"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-no",
+      "presentation": {
+        "text": "No",
+        "imageAssetId": "img-no",
+        "contentDescription": "No"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-say-no"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-help",
+      "presentation": {
+        "text": "Help",
+        "imageAssetId": "img-help",
+        "contentDescription": "Please help me"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-say-help"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-toilet",
+      "presentation": {
+        "text": "Toilet",
+        "imageAssetId": "img-toilet",
+        "contentDescription": "I need the toilet"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-say-toilet"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-happy",
+      "presentation": {
+        "text": "Happy",
+        "imageAssetId": "img-happy",
+        "contentDescription": "I feel happy"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-say-happy"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-tired",
+      "presentation": {
+        "text": "Tired",
+        "imageAssetId": "img-tired",
+        "contentDescription": "I am tired"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-say-tired"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-chime",
+      "presentation": {
+        "text": "🔔 Chime",
+        "contentDescription": "Play attention chime"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "play-chime"
+        }
+      ],
+      "styleProfileId": "aac-tile"
+    },
+    {
+      "id": "aac-emergency",
+      "presentation": {
+        "text": "Emergency",
+        "contentDescription": "Open emergency phrases"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "to-emergency"
+        }
+      ],
+      "styleOverride": {
+        "background": "#FFB00020",
+        "foreground": "#FFFFFFFF",
+        "fontWeight": 700
+      }
+    },
+    {
+      "id": "aac-letters",
+      "presentation": {
+        "text": "ABC",
+        "contentDescription": "Letters"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "navigate-latin"
+        }
+      ],
+      "styleProfileId": "command-key"
+    },
+    {
+      "id": "em-help-now",
+      "presentation": {
+        "text": "I need help now"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-em-help-now"
+        }
+      ]
+    },
+    {
+      "id": "em-call-carer",
+      "presentation": {
+        "text": "Call my carer"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-em-call-carer"
+        }
+      ]
+    },
+    {
+      "id": "em-pain",
+      "presentation": {
+        "text": "I am in pain"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-em-pain"
+        }
+      ]
+    },
+    {
+      "id": "em-breathe",
+      "presentation": {
+        "text": "I can't breathe"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "deliver-em-breathe"
+        }
+      ]
+    },
+    {
+      "id": "em-back",
+      "presentation": {
+        "text": "Back",
+        "contentDescription": "Back to communication board"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "navigate-aac-board"
+        }
+      ],
+      "styleProfileId": "command-key"
+    }
+  ],
+  "effects": [
+    {
+      "type": "DeleteBackward",
+      "id": "delete-backward"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-space",
+      "text": " "
+    },
+    {
+      "type": "SwitchInputMethod",
+      "id": "switch-ime"
+    },
+    {
+      "type": "EditorAction",
+      "id": "editor-enter",
+      "action": "ENTER"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2c",
+      "text": ","
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2e",
+      "text": "."
+    },
+    {
+      "type": "Navigate",
+      "id": "navigate-symbols",
+      "groupId": "symbols"
+    },
+    {
+      "type": "Navigate",
+      "id": "navigate-emoji",
+      "groupId": "emoji"
+    },
+    {
+      "type": "NavigateHome",
+      "id": "navigate-home"
+    },
+    {
+      "type": "ToggleState",
+      "id": "toggle-case",
+      "stateId": "case"
+    },
+    {
+      "type": "SetState",
+      "id": "caps-on",
+      "stateId": "caps-lock",
+      "value": "on"
+    },
+    {
+      "type": "SetState",
+      "id": "caps-off",
+      "stateId": "caps-lock",
+      "value": "off"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-51",
+      "token": "Q"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-71",
+      "token": "q"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-57",
+      "token": "W"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-77",
+      "token": "w"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-45",
+      "token": "E"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-65",
+      "token": "e"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-52",
+      "token": "R"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-72",
+      "token": "r"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-54",
+      "token": "T"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-74",
+      "token": "t"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-59",
+      "token": "Y"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-79",
+      "token": "y"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-55",
+      "token": "U"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-75",
+      "token": "u"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-49",
+      "token": "I"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-69",
+      "token": "i"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-4f",
+      "token": "O"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-6f",
+      "token": "o"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-50",
+      "token": "P"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-70",
+      "token": "p"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-41",
+      "token": "A"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-61",
+      "token": "a"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-53",
+      "token": "S"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-73",
+      "token": "s"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-44",
+      "token": "D"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-64",
+      "token": "d"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-46",
+      "token": "F"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-66",
+      "token": "f"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-47",
+      "token": "G"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-67",
+      "token": "g"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-48",
+      "token": "H"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-68",
+      "token": "h"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-4a",
+      "token": "J"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-6a",
+      "token": "j"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-4b",
+      "token": "K"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-6b",
+      "token": "k"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-4c",
+      "token": "L"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-6c",
+      "token": "l"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-5a",
+      "token": "Z"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-7a",
+      "token": "z"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-58",
+      "token": "X"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-78",
+      "token": "x"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-43",
+      "token": "C"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-63",
+      "token": "c"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-56",
+      "token": "V"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-76",
+      "token": "v"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-42",
+      "token": "B"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-62",
+      "token": "b"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-4e",
+      "token": "N"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-6e",
+      "token": "n"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-4d",
+      "token": "M"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-6d",
+      "token": "m"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-c9",
+      "token": "É"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-e9",
+      "token": "é"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-c8",
+      "token": "È"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-e8",
+      "token": "è"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-ca",
+      "token": "Ê"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-ea",
+      "token": "ê"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-cb",
+      "token": "Ë"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-eb",
+      "token": "ë"
+    },
+    {
+      "type": "ShowPopup",
+      "id": "show-fr-e-popup",
+      "groupId": "fr-e-popup"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-c0",
+      "token": "À"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-e0",
+      "token": "à"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-c2",
+      "token": "Â"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-e2",
+      "token": "â"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-c6",
+      "token": "Æ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-e6",
+      "token": "æ"
+    },
+    {
+      "type": "ShowPopup",
+      "id": "show-fr-a-popup",
+      "groupId": "fr-a-popup"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-c7",
+      "token": "Ç"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-e7",
+      "token": "ç"
+    },
+    {
+      "type": "ShowPopup",
+      "id": "show-fr-c-popup",
+      "groupId": "fr-c-popup"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-d9",
+      "token": "Ù"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-f9",
+      "token": "ù"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-db",
+      "token": "Û"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-fb",
+      "token": "û"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-dc",
+      "token": "Ü"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-fc",
+      "token": "ü"
+    },
+    {
+      "type": "ShowPopup",
+      "id": "show-fr-u-popup",
+      "groupId": "fr-u-popup"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-ce",
+      "token": "Î"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-ee",
+      "token": "î"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-cf",
+      "token": "Ï"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-ef",
+      "token": "ï"
+    },
+    {
+      "type": "ShowPopup",
+      "id": "show-fr-i-popup",
+      "groupId": "fr-i-popup"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-d4",
+      "token": "Ô"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-f4",
+      "token": "ô"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-152",
+      "token": "Œ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-153",
+      "token": "œ"
+    },
+    {
+      "type": "ShowPopup",
+      "id": "show-fr-o-popup",
+      "groupId": "fr-o-popup"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-31",
+      "text": "1"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-32",
+      "text": "2"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-33",
+      "text": "3"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-34",
+      "text": "4"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-35",
+      "text": "5"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-36",
+      "text": "6"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-37",
+      "text": "7"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-38",
+      "text": "8"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-39",
+      "text": "9"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-30",
+      "text": "0"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-40",
+      "text": "@"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-23",
+      "text": "#"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-20ac",
+      "text": "€"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-25",
+      "text": "%"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-26",
+      "text": "&"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2d",
+      "text": "-"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2b",
+      "text": "+"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-28",
+      "text": "("
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-29",
+      "text": ")"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2a",
+      "text": "*"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-22",
+      "text": "\""
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-27",
+      "text": "'"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-3a",
+      "text": ":"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-3b",
+      "text": ";"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-21",
+      "text": "!"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-3f",
+      "text": "?"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2f",
+      "text": "/"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f600",
+      "text": "😀"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f602",
+      "text": "😂"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2764-fe0f",
+      "text": "❤️"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f44d",
+      "text": "👍"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f44d-1f3fd",
+      "text": "👍🏽"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f64f",
+      "text": "🙏"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f389",
+      "text": "🎉"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f622",
+      "text": "😢"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f469-200d-1f4bb",
+      "text": "👩‍💻"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f1f5-1f1f9",
+      "text": "🇵🇹"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f525",
+      "text": "🔥"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2705",
+      "text": "✅"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f914",
+      "text": "🤔"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f634",
+      "text": "😴"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-1f355",
+      "text": "🍕"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-2615",
+      "text": "☕"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3142",
+      "token": "ㅂ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3143",
+      "token": "ㅃ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3148",
+      "token": "ㅈ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3149",
+      "token": "ㅉ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3137",
+      "token": "ㄷ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3138",
+      "token": "ㄸ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3131",
+      "token": "ㄱ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3132",
+      "token": "ㄲ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3145",
+      "token": "ㅅ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3146",
+      "token": "ㅆ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-315b",
+      "token": "ㅛ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3155",
+      "token": "ㅕ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3151",
+      "token": "ㅑ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3150",
+      "token": "ㅐ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3152",
+      "token": "ㅒ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3154",
+      "token": "ㅔ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3156",
+      "token": "ㅖ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3141",
+      "token": "ㅁ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3134",
+      "token": "ㄴ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3147",
+      "token": "ㅇ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3139",
+      "token": "ㄹ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-314e",
+      "token": "ㅎ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3157",
+      "token": "ㅗ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3153",
+      "token": "ㅓ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-314f",
+      "token": "ㅏ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3163",
+      "token": "ㅣ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-314b",
+      "token": "ㅋ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-314c",
+      "token": "ㅌ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-314a",
+      "token": "ㅊ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-314d",
+      "token": "ㅍ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3160",
+      "token": "ㅠ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-315c",
+      "token": "ㅜ"
+    },
+    {
+      "type": "SendInputToken",
+      "id": "token-3161",
+      "token": "ㅡ"
+    },
+    {
+      "type": "ToggleState",
+      "id": "toggle-hangul-shift",
+      "stateId": "hangul-shift"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-636",
+      "text": "ض"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-635",
+      "text": "ص"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-62b",
+      "text": "ث"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-642",
+      "text": "ق"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-641",
+      "text": "ف"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-63a",
+      "text": "غ"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-639",
+      "text": "ع"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-647",
+      "text": "ه"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-62e",
+      "text": "خ"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-62d",
+      "text": "ح"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-62c",
+      "text": "ج"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-634",
+      "text": "ش"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-633",
+      "text": "س"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-64a",
+      "text": "ي"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-628",
+      "text": "ب"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-644",
+      "text": "ل"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-627",
+      "text": "ا"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-62a",
+      "text": "ت"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-646",
+      "text": "ن"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-645",
+      "text": "م"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-643",
+      "text": "ك"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-637",
+      "text": "ط"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-626",
+      "text": "ئ"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-621",
+      "text": "ء"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-624",
+      "text": "ؤ"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-631",
+      "text": "ر"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-649",
+      "text": "ى"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-629",
+      "text": "ة"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-648",
+      "text": "و"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-632",
+      "text": "ز"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-638",
+      "text": "ظ"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-62f",
+      "text": "د"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-60c",
+      "text": "،"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-say-water",
+      "payloadId": "say-water"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-say-food",
+      "payloadId": "say-food"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-say-yes",
+      "payloadId": "say-yes"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-say-no",
+      "payloadId": "say-no"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-say-help",
+      "payloadId": "say-help"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-say-toilet",
+      "payloadId": "say-toilet"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-say-happy",
+      "payloadId": "say-happy"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-say-tired",
+      "payloadId": "say-tired"
+    },
+    {
+      "type": "DeliverAsset",
+      "id": "play-chime",
+      "assetId": "audio-chime"
+    },
+    {
+      "type": "Navigate",
+      "id": "to-emergency",
+      "groupId": "aac-emergency"
+    },
+    {
+      "type": "Navigate",
+      "id": "navigate-latin",
+      "groupId": "latin"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-em-help-now",
+      "payloadId": "em-help-now"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-em-call-carer",
+      "payloadId": "em-call-carer"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-em-pain",
+      "payloadId": "em-pain"
+    },
+    {
+      "type": "DeliverCommunicationPayload",
+      "id": "deliver-em-breathe",
+      "payloadId": "em-breathe"
+    },
+    {
+      "type": "Navigate",
+      "id": "navigate-aac-board",
+      "groupId": "aac-board"
+    }
+  ],
+  "states": [
+    {
+      "id": "case",
+      "values": [
+        "lower",
+        "upper"
+      ],
+      "initial": "lower",
+      "lifetime": "ONE_SHOT"
+    },
+    {
+      "id": "caps-lock",
+      "values": [
+        "off",
+        "on"
+      ],
+      "initial": "off"
+    },
+    {
+      "id": "hangul-shift",
+      "values": [
+        "off",
+        "on"
+      ],
+      "initial": "off",
+      "lifetime": "ONE_SHOT"
+    }
+  ],
+  "assets": [
+    {
+      "id": "img-water",
+      "type": "IMAGE",
+      "mimeType": "image/png",
+      "path": "builtin/water.png"
+    },
+    {
+      "id": "img-food",
+      "type": "IMAGE",
+      "mimeType": "image/png",
+      "path": "builtin/food.png"
+    },
+    {
+      "id": "img-yes",
+      "type": "IMAGE",
+      "mimeType": "image/png",
+      "path": "builtin/yes.png"
+    },
+    {
+      "id": "img-no",
+      "type": "IMAGE",
+      "mimeType": "image/png",
+      "path": "builtin/no.png"
+    },
+    {
+      "id": "img-help",
+      "type": "IMAGE",
+      "mimeType": "image/png",
+      "path": "builtin/help.png"
+    },
+    {
+      "id": "img-toilet",
+      "type": "IMAGE",
+      "mimeType": "image/png",
+      "path": "builtin/toilet.png"
+    },
+    {
+      "id": "img-happy",
+      "type": "IMAGE",
+      "mimeType": "image/png",
+      "path": "builtin/happy.png"
+    },
+    {
+      "id": "img-tired",
+      "type": "IMAGE",
+      "mimeType": "image/png",
+      "path": "builtin/tired.png"
+    },
+    {
+      "id": "audio-chime",
+      "type": "AUDIO",
+      "mimeType": "audio/wav",
+      "path": "builtin/chime.wav"
+    }
+  ],
+  "feedbackProfiles": [
+    {
+      "id": "standard",
+      "haptic": true,
+      "hapticStrength": "LIGHT",
+      "sound": false
+    },
+    {
+      "id": "spoken",
+      "hapticStrength": "MEDIUM",
+      "speak": true
+    }
+  ],
+  "styleProfiles": [
+    {
+      "id": "dark-surface",
+      "normal": {
+        "background": "#FF121214"
+      }
+    },
+    {
+      "id": "dark-key",
+      "normal": {
+        "background": "#FF2E2E33",
+        "foreground": "#FFF5F5F7",
+        "cornerRadiusDp": 8.0
+      },
+      "pressed": {
+        "background": "#FF4A4A52"
+      }
+    },
+    {
+      "id": "light-surface",
+      "normal": {
+        "background": "#FFE4E6EA"
+      }
+    },
+    {
+      "id": "light-key",
+      "normal": {
+        "background": "#FFFFFFFF",
+        "foreground": "#FF111114",
+        "cornerRadiusDp": 8.0
+      },
+      "pressed": {
+        "background": "#FFC9CCD2"
+      }
+    },
+    {
+      "id": "hc-surface",
+      "normal": {
+        "background": "#FF000000"
+      }
+    },
+    {
+      "id": "hc-key",
+      "normal": {
+        "background": "#FF000000",
+        "foreground": "#FFFFFFFF",
+        "fontWeight": 700,
+        "borderWidthDp": 2.0,
+        "borderColor": "#FFFFFFFF"
+      },
+      "pressed": {
+        "background": "#FF333333"
+      }
+    },
+    {
+      "id": "command-key",
+      "normal": {
+        "background": "#FF404048",
+        "fontSizeSp": 20.0
+      }
+    },
+    {
+      "id": "accent-key",
+      "normal": {
+        "background": "#FF2F6FDB",
+        "foreground": "#FFFFFFFF"
+      },
+      "pressed": {
+        "background": "#FF2356AD"
+      }
+    },
+    {
+      "id": "aac-tile",
+      "normal": {
+        "fontSizeSp": 16.0,
+        "cornerRadiusDp": 14.0,
+        "paddingDp": 6.0
+      }
+    },
+    {
+      "id": "popup",
+      "normal": {
+        "background": "#FF26262B"
+      }
+    },
+    {
+      "id": "candidate",
+      "normal": {
+        "foreground": "#FFF5F5F7",
+        "fontSizeSp": 20.0
+      }
+    }
+  ],
+  "themes": [
+    {
+      "id": "dark",
+      "name": "Dark",
+      "keyboardStyleId": "dark-surface",
+      "buttonStyleId": "dark-key",
+      "popupStyleId": "popup",
+      "candidateStyleId": "candidate"
+    },
+    {
+      "id": "light",
+      "name": "Light",
+      "keyboardStyleId": "light-surface",
+      "buttonStyleId": "light-key",
+      "popupStyleId": "light-surface"
+    },
+    {
+      "id": "high-contrast",
+      "name": "High contrast",
+      "keyboardStyleId": "hc-surface",
+      "buttonStyleId": "hc-key",
+      "popupStyleId": "hc-surface",
+      "candidateStyleId": "candidate"
+    }
+  ],
+  "payloads": [
+    {
+      "id": "say-water",
+      "text": "I would like some water",
+      "imageAssetId": "img-water",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "say-food",
+      "text": "I am hungry",
+      "imageAssetId": "img-food",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "say-yes",
+      "text": "Yes",
+      "imageAssetId": "img-yes",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "say-no",
+      "text": "No",
+      "imageAssetId": "img-no",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "say-help",
+      "text": "Please help me",
+      "imageAssetId": "img-help",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "say-toilet",
+      "text": "I need the toilet",
+      "imageAssetId": "img-toilet",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "say-happy",
+      "text": "I feel happy",
+      "imageAssetId": "img-happy",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "say-tired",
+      "text": "I am tired",
+      "imageAssetId": "img-tired",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "em-help-now",
+      "text": "I need help now",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "em-call-carer",
+      "text": "Call my carer",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "em-pain",
+      "text": "I am in pain",
+      "deliveryPolicyId": "speak-and-type"
+    },
+    {
+      "id": "em-breathe",
+      "text": "I can't breathe",
+      "deliveryPolicyId": "speak-and-type"
+    }
+  ],
+  "deliveryPolicies": [
+    {
+      "id": "speak-and-type",
+      "speakText": true,
+      "commitText": true
+    }
+  ],
+  "languageProfiles": [
+    {
+      "id": "en",
+      "language": "en",
+      "writingSystemIds": [
+        "latin"
+      ]
+    },
+    {
+      "id": "fr",
+      "language": "fr",
+      "writingSystemIds": [
+        "latin"
+      ]
+    },
+    {
+      "id": "zh-pinyin",
+      "language": "zh-Hans",
+      "writingSystemIds": [
+        "han"
+      ],
+      "inputMethod": "PINYIN"
+    },
+    {
+      "id": "ja-romaji",
+      "language": "ja",
+      "writingSystemIds": [
+        "kana"
+      ],
+      "inputMethod": "ROMAJI_KANA"
+    },
+    {
+      "id": "ko",
+      "language": "ko",
+      "writingSystemIds": [
+        "hangul"
+      ],
+      "inputMethod": "HANGUL_2SET"
+    },
+    {
+      "id": "ar",
+      "language": "ar",
+      "writingSystemIds": [
+        "arabic"
+      ]
+    }
+  ],
+  "writingSystems": [
+    {
+      "id": "latin",
+      "script": "Latn"
+    },
+    {
+      "id": "han",
+      "script": "Hans"
+    },
+    {
+      "id": "kana",
+      "script": "Jpan"
+    },
+    {
+      "id": "hangul",
+      "script": "Hang"
+    },
+    {
+      "id": "arabic",
+      "script": "Arab",
+      "textDirection": "RTL"
+    }
+  ]
+}

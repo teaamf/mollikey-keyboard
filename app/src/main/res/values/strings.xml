@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MolliKey</string>
+    <string name="ime_name">MolliKey</string>
+    <string name="bar_tools">Bar tools</string>
+    <string name="typing_help">Typing help</string>
+    <string name="typing_help_session">Typing help · this session</string>
+    <string name="typing_help_counts">Applied %1$d · Changed back %2$d</string>
+    <string name="typing_help_off">No automatic typing help is on</string>
+    <string name="typing_help_next_key">For the next key</string>
+    <string name="undo_typing_help">Undo %1$s</string>
+    <!-- D58: where "Get packs" sends the person's browser. MolliKey itself never goes online. -->
+    <string name="pack_site" translatable="false">https://github.com/teaamf/-mollikey-packs</string>
+</resources>

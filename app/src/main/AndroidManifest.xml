@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No network permission (SEC-001). Explicitly chosen Bridges can hand limited text to another app (D48/D56). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Every merged manifest is checked (app/build.gradle.kts): a dependency requesting network permission fails
+         the build rather than silently changing MolliKey's offline boundary. -->
+    <!-- Recording a sound for a key, in the app, only when the author taps Record (D44). The keyboard never listens. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- D56: see the apps that offer suggestions to MolliKey (plugins). Seeing them is all: nothing is used unless chosen. -->
+    <queries>
+        <intent><action android:name="dev.mollikey.action.SUGGESTIONS" /></intent>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
+
+    <application
+        android:name=".MolliKeyApplication"
+        android:allowBackup="false"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- D55: "Open with MolliKey" for a pack file the person downloaded or was given. Files only: never web links. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/x-mollikey-pack" />
+            </intent-filter>
+            <!-- D58: the same file shared to MolliKey (Files, a chat or mail app): read and shown first, as above. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/x-mollikey-pack" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".ime.MolliKeyImeService"
+            android:exported="true"
+            android:label="@string/ime_name"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data android:name="android.view.im" android:resource="@xml/method" />
+        </service>
+
+        <!-- Read-only, temporarily granted URIs for images committed to editors (SEC-004). -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>

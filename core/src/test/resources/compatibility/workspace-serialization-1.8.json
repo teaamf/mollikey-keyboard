@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "keyboards": [
+    {
+      "id": "kb",
+      "groupIds": [
+        "g"
+      ],
+      "stateIds": [
+        "case"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g",
+      "layoutId": "l",
+      "placements": [
+        {
+          "buttonId": "a",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "buttonId": "shift",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "buttonId": "del",
+          "row": 0,
+          "column": 2
+        }
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "id": "l",
+      "rows": 1,
+      "columns": 3
+    }
+  ],
+  "buttons": [
+    {
+      "id": "a",
+      "presentation": {
+        "text": "a"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "commit-a"
+        }
+      ],
+      "stateVariants": [
+        {
+          "when": {
+            "stateId": "case",
+            "value": "upper"
+          },
+          "presentation": {
+            "text": "A"
+          },
+          "bindings": [
+            {
+              "trigger": "TAP",
+              "effectId": "commit-upper-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shift",
+      "presentation": {
+        "text": "⇧",
+        "contentDescription": "Shift"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "set-upper"
+        }
+      ]
+    },
+    {
+      "id": "del",
+      "presentation": {
+        "text": "⌫",
+        "contentDescription": "Delete"
+      },
+      "bindings": [
+        {
+          "trigger": "TAP",
+          "effectId": "delete"
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "type": "CommitText",
+      "id": "commit-a",
+      "text": "a"
+    },
+    {
+      "type": "CommitText",
+      "id": "commit-upper-a",
+      "text": "A"
+    },
+    {
+      "type": "SetState",
+      "id": "set-upper",
+      "stateId": "case",
+      "value": "upper"
+    },
+    {
+      "type": "DeleteBackward",
+      "id": "delete"
+    }
+  ],
+  "states": [
+    {
+      "id": "case",
+      "values": [
+        "lower",
+        "upper"
+      ],
+      "initial": "lower",
+      "lifetime": "ONE_SHOT"
+    }
+  ],
+  "assets": [
+    {
+      "id": "tone",
+      "type": "AUDIO",
+      "mimeType": "audio/wav",
+      "path": "builtin/tone.wav"
+    }
+  ],
+  "builtInVersion": 0,
+  "packs": [
+    {
+      "id": "org.example.compat",
+      "name": "Compatibility",
+      "version": 1,
+      "licence": "CC0-1.0",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "app": {
+    "keyHeightDp": 40.0,
+    "keyPreview": true,
+    "feedback": {
+      "sound": true,
+      "soundAssetId": "tone"
+    },
+    "interaction": {
+      "repeatInitialDelayMs": 400,
+      "repeatIntervalMs": 60
+    }
+  }
+}

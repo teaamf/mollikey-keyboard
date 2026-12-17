@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.wav binary
+# Keep the checksum-pinned upstream vectors verbatim, including comment whitespace.
+core/src/test/resources/unicode/17.0.0/GraphemeBreakTest.txt whitespace=-blank-at-eol
+app/src/androidTest/assets/unicode/17.0.0/GraphemeBreakTest.txt whitespace=-blank-at-eol

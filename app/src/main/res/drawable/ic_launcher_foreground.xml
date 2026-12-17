@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A keyboard in the adaptive icon safe zone; code-native shapes, with no raster or remote asset. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+        android:pathData="M29,35 L79,35 Q83,35 83,39 L83,69 Q83,73 79,73 L29,73 Q25,73 25,69 L25,39 Q25,35 29,35 Z M30,40 L30,68 L78,68 L78,40 Z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M34,44 h7 v6 h-7 Z M45,44 h7 v6 h-7 Z M56,44 h7 v6 h-7 Z M67,44 h7 v6 h-7 Z M34,54 h7 v6 h-7 Z M45,54 h7 v6 h-7 Z M56,54 h7 v6 h-7 Z M67,54 h7 v6 h-7 Z M42,63 h24 v3 h-24 Z" />
+</vector>

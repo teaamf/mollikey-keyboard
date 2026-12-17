@@ -1,0 +1,16 @@
+MolliKey
+Copyright 2026 The MolliKey authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes data derived from the Unicode Character Database,
+Unicode 17.0.0 (grapheme cluster break properties and test data),
+Copyright (c) 1991-2026 Unicode, Inc., used under the Unicode License V3.
+See licenses/Unicode-LICENSE.txt.
+
+The Android app bundles AndroidX and Jetpack Compose libraries, Material icons,
+the Kotlin standard library and kotlinx.serialization, each under the
+Apache License, Version 2.0.
+
+Dictionary and language packs are not part of this product. Each pack carries
+its own licence (for example, the Chinese Pinyin pack is CC BY-SA 4.0).
